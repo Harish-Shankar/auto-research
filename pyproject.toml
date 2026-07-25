@@ -1,0 +1,29 @@
+[project]
+name = "auto-research"
+version = "0.1.0"
+description = "A recursive-LM research agent for theoretical CS and mathematics, with Aristotle autoformalization"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aristotlelib>=2.1.0",
+    "httpx>=0.28.1",
+    "pypdf>=6.14.2",
+    "python-dotenv>=1.2.2",
+    "rlms>=0.1.3",
+    "sympy>=1.14.0",
+    "textual>=8.2.8",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.setuptools]
+py-modules = []
